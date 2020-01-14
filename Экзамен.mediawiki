@@ -527,7 +527,7 @@ CSS3 заметно увеличила возможности стилей:
 выглядеть элемент.</P>
 <P CLASS="western" STYLE="margin-bottom: 0.11in">Правило
 состоит из селектора и блока объявлений.</P>
-<P CLASS="western" ALIGN=CENTER STYLE="margin-bottom: 0.11in"><IMG SRC="9bba43f4aca9b1cccae13ad24dfcd482_html_73278df2.png" NAME="Рисунок 1" ALIGN=BOTTOM WIDTH=432 HEIGHT=160 BORDER=0></P>
+<P CLASS="western" ALIGN=CENTER STYLE="margin-bottom: 0.11in"></P>
 <P CLASS="western" STYLE="margin-bottom: 0.11in"><B>Селектор</B>
 — это формальное описание того элемента
 или группы элементов, к которым применяется
